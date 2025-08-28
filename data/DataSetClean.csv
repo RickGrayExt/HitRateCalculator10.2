@@ -1,0 +1,4 @@
+Order_Date,Time,Customer_Id,Product_Category,Product,Sales,Quantity,Order_Priority
+28/08/2025,08:00:00,123,Electronics,TV,1000,10,Low
+28/08/2025,08:15:00,124,Electronics,Fridge,1200,5,High
+28/08/2025,09:00:00,125,Home,Chair,300,20,Medium
